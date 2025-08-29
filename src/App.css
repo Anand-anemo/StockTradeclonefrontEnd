@@ -1,0 +1,31 @@
+#supportHero{
+  background-color: rgb(56, 126, 209);
+  color: white;
+}
+
+#supportHero a{
+  color: white;
+}
+
+.mg-pd{
+    margin: 0 250px !important ;
+    padding: 35px 0  !important;
+}
+.pd-0{
+    padding: 0 !important;
+}
+
+#supportWrapper{
+  display: flex;
+  justify-content: space-between;
+   margin: 0 250px !important ;
+   padding: 35px 0  !important;
+}
+
+#supportHero input{
+      padding: 18px 20px;
+    width: 85%;
+    font-size: 14px;
+    border-radius: 4px;
+    border: none;
+}

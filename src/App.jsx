@@ -1,12 +1,21 @@
 
 import './App.css'
+import HomePage from './landing_page/home/HomePage'
+import OpenAccount from "./landing_page/OpenAccount";
+import NavBar from "./landing_page/NavBar";
+import Footer from "./landing_page/Footer";
+import 'bootstrap/dist/css/bootstrap.min.css';
+import { Outlet } from 'react-router-dom';
 
 function App() {
 
 
   return (
     <>
-      <h1>Hello</h1>
+      <NavBar></NavBar>
+      <Outlet></Outlet>
+      <OpenAccount></OpenAccount>
+      <Footer></Footer>
     </>
   )
 }
